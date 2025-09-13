@@ -1,0 +1,19 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 80px; 
+  margin-bottom: 80px;
+  padding: 40px 20px;
+  /* padding-bottom: 0px; */
+  background-color: #f5f7fa;
+  border-radius: 15px;
+  overflow-y: auto;
+  height: calc(100vh - 200px);
+  position: relative;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.container::-webkit-scrollbar {
+  display: none; 
+}
