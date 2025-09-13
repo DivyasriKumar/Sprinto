@@ -14,6 +14,7 @@ import {
 export class ChatWindowComponent implements AfterViewChecked {
   @Input() messages: { sender: 'user' | 'bot'; text: string }[] = [];
   @ViewChild('scrollMe') private scrollContainer!: ElementRef;
+  isBotTyping = false;
 
   ngAfterViewChecked() {
     this.scrollToBottom();

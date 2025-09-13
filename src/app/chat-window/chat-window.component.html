@@ -1,5 +1,21 @@
 <div class="messages" #scrollMe>
   <div *ngFor="let msg of messages" [ngClass]="msg.sender">
-    <div class="message-bubble">{{ msg.text }}</div>
+    <div class="message-bubble">
+      <ng-container *ngIf="msg.sender === 'bot'">
+        <mat-icon class="chat-icon">smart_toy</mat-icon>
+        {{ msg.text }}
+      </ng-container>
+      <ng-container *ngIf="msg.sender === 'user'">
+        {{ msg.text }}
+        <mat-icon class="chat-icon user-icon">person</mat-icon>
+      </ng-container>
+    </div>
+  </div>
+    <div *ngIf="isBotTyping" class="bot">
+    <div class="message-bubble typing-bubble">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
   </div>
 </div>

@@ -4,6 +4,7 @@
   max-height: 100vh;
   display: flex;
   flex-direction: column;
-  border: 1px solid #ccc;
+  border: 1px solid #ec7bf8;
+  border-radius: 15px;
   overflow: hidden;
 }
